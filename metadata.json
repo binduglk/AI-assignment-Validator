@@ -1,0 +1,5 @@
+{
+  "name": "AI Powered Assignment Validator",
+  "description": "An AI-powered tool to evaluate student assignments based on relevance, quality, grammar, and originality, providing structured feedback and a corrected version of the text.",
+  "requestFramePermissions": []
+}
